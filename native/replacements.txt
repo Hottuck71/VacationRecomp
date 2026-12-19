@@ -1,0 +1,30 @@
+# Game functions replaced by host code in native/src/main.c, for Go Vacation (USA, SGVEAF). One "address name" per line.
+# Found from PartyRecomp's list by matching function bodies (scripts/port_addresses.py), and by hand where the
+# game's own code differs (the frame rate setter).
+800512A0 __OSInitAudioSystem
+80051470 __OSStopAudioSystem
+80081D30 OSReport
+80054910 OSFatal
+800AFF20 WUDInit
+8007B2F0 __AXOutInitDSP
+800BD5C0 GKI_getbuf
+800C5D88 BTA_HhSendData
+800C5F2C BluetoothTick
+800A58B0 MotionPlusCheck
+8007B1B0 AICallbackWatch
+80081A90 DSPCheckMailToDSP
+80081AD0 DSPSendMailToDSP
+80051570 DCInvalidateRange
+800515A0 DCFlushRange
+800515D0 DCStoreRange
+80051600 DCFlushRangeNoSync
+80051630 DCStoreRangeNoSync
+80051660 DCZeroRange
+80051690 ICInvalidateRange
+800043C4 memcpy
+8012E500 memmove
+80004714 memset
+8006BC70 GXCopyTexWatch
+8008EDC0 RSOLinkListWatch
+8008EDE0 RSOUnLinkListWatch
+80054360 OSExecl
